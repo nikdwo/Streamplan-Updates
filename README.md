@@ -4,6 +4,15 @@ Streamplan bringt Streamkalender, YouTube-Redaktionsplanung und den Live-Bereich
 
 **[Aktuelle Version für Windows x64 herunterladen](https://github.com/nikdwo/Streamplan-Updates/releases/latest)**
 
+## Handbuch
+
+Das **[deutsche Streamplan-Wiki](https://github.com/nikdwo/Streamplan-Updates/wiki)** erklärt die Windows-App Schritt für Schritt mit Beispielen und Screenshots.
+
+- [Vom ersten Stream zum YouTube-Short](https://github.com/nikdwo/Streamplan-Updates/wiki/Erste-Schritte)
+- [Kalender und Wochenvergleich](https://github.com/nikdwo/Streamplan-Updates/wiki/Kalender) · [Bibliotheken verknüpfen](https://github.com/nikdwo/Streamplan-Updates/wiki/Verknuepfungen)
+- [Live-Fenster anordnen](https://github.com/nikdwo/Streamplan-Updates/wiki/Live-Layout) · [Twitch verbinden](https://github.com/nikdwo/Streamplan-Updates/wiki/Twitch) · [OBS einrichten](https://github.com/nikdwo/Streamplan-Updates/wiki/OBS)
+- [Planung sichern und wiederherstellen](https://github.com/nikdwo/Streamplan-Updates/wiki/Sicherungen) · [Tastenkürzel und Hilfe](https://github.com/nikdwo/Streamplan-Updates/wiki/Hilfe)
+
 ## Installation
 
 1. Öffne den Link und wähle unter **Assets** die Datei mit der Endung `-Windows-x64.exe`.
